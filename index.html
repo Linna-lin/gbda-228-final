@@ -96,16 +96,19 @@
         border-top: 10px solid #ffffff;
         border-bottom: 10px solid #ffffff;
         display: grid;
-        grid-template-columns: 28% 66%;
-        gap: 1%;
-        padding-left: 120px
+        grid-template-columns: 120px 400px 400px 120px;
       }
       
-     
+      .crew-text {
+        grid-area: 1/2/span 1/span 2;
+        z-index: 1;
+        color: #ffffff;
+      }
+      
       .twosidefade {
         mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
         height: 490px;
-        
+        grid-area: 1/2/span 1/ span 4;
       }
       
      
@@ -135,7 +138,7 @@
     </div>
     
     <div class="meet-the-crew">
-      <h3>Meet the Crew</h3>
+      <div class="crew-text">Meet the Crew</div>
       <div class="twosidefade">
     <img src="astral-express-crew.jpg" alt="description of image">
     </div>
