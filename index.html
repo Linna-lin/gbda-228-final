@@ -44,6 +44,11 @@
         width: 100%;
       }
       
+      a {
+        text-decoration: none;
+        color: #ffffff;
+      }
+      
      
       .content {
         margin: 120px;
@@ -97,6 +102,7 @@
         border-bottom: 10px solid #c0ad7e;
         display: grid;
         grid-template-columns: 120px 400px 400px 120px;
+        grid-template-rows: 100px 250px 100px;
       }
       
       .crew-text {
@@ -113,6 +119,12 @@
         grid-area: 1/2/span 1/ span 4;
       }
       
+      #crewlink {
+        grid-area: 3/2/span 3/span 2;
+        border: 2px solid #ffffff;
+        align-content: center;
+        z-index: 9;
+      }
      
     </style>
   </head>
@@ -122,7 +134,7 @@
   
   <body>
     <header>
-      <h1>Astral express</h1>
+      <h1>Astral Express</h1>
     </header>
     
     
@@ -139,8 +151,14 @@
     <h3>The astral Express has travelled through the cosmos</h3>
     </div>
     
+    <!--Crew section-->
     <div class="meet-the-crew">
-      <div class="crew-text">Meet the Crew</div>
+      <div class="crew-text">Astral Express Crew</div>
+      
+      <div id="crewlink">
+      <a href="crew.html">Meet the Crew</a>
+      </div>
+      
       <div class="twosidefade">
     <img src="astral-express-crew.jpg" alt="description of image">
     </div>
