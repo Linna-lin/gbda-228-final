@@ -4,8 +4,12 @@
     <meta charset="UTF-8">
     
     <title>HSR Astral Express Site</title>
-    <!--style stuff and links come here -->
-    <!--replace background colour with image-->
+   
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    
     <style>
       body {
         width: 1440px;
@@ -16,7 +20,7 @@
         padding-right: 120px;*/
         margin: 0px auto;
         max-width: 1440px;
-        
+        font-family: "Noto Sans";
       }
       
       h1 {
@@ -114,7 +118,16 @@
         display: grid;
         grid-template-columns: 120px 400px 800px 120px;
         grid-template-rows: 100px 250px 100px;
-        /*grid-template: 100px 250px 100px / 120px 400px 400px 120px;*/
+       
+      }
+      
+      .meet-the-crew a {
+        padding: 10px;
+        border: 2px solid #ffffff;
+        border-radius: 30px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-size: 1.5em;
       }
       
       .crew-text {
@@ -142,7 +155,6 @@
       
       #crewlink {
         grid-area: 3/2/span 1/span 1;
-        border: 2px solid #ffffff;
         align-content: center;
         z-index: 9;
       }
