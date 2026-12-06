@@ -108,20 +108,6 @@
         display: none;
       }
       
-      .description {
-        display: grid;
-        grid-template-columns: 33% 33% 33%;
-        grid-template-rows: 50% 50%;
-      }
-      
-      .descrition h2 {
-        grid-area: 1/1/span 1/span 1;
-      }
-      
-      .description p {
-        grid-area: 2/1/span 1/span 1;
-      }
-      
       .tabs input[type="radio"]:checked + label + .content {
         display: block;
       }
@@ -130,8 +116,32 @@
         background-color: #aaaaaa;
       }
       
+      .description {
+        width: 1200px;
+        height: 500px;
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        grid-template-rows: 20% 80%;
+        
+      }
       
+      .description h2 {
+        grid-area: 1/1/span 1/span 1;
+        font-size: 2.5em;
+      }
       
+      .description p {
+        grid-area: 2/1/span 1/span 1;
+        font-size: 1.5em;
+      }
+      
+      .description img {
+        grid-area: 1/3/span 2/span 1;
+        width: 350px;
+        margin: 20px;
+        border-radius: 40px;
+        border: 5px solid #000000;
+      }
       
     </style>
   </head>
@@ -157,6 +167,7 @@
     <div class="description">
       <h2>Himeko-Navigator</h2>
      <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+      <img src="himeko-lightcone.jpg" alt="description of image">
      </div>
       </div>
     
@@ -184,6 +195,7 @@
     <div class="description">
     <h2>Dan Heng</h2>
      <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+      <img src="danheng-lightcone.jpg" alt="description of image">
      </div>
      </div>
      
