@@ -55,75 +55,54 @@
         
       }
       
-      #bigtext {
-      text-align: center;
-        margin: 120px;
-        font-size: 2em;
-      }
-      
-      .imgleft{
-        left: 0px;
-        margin-top: 20px;
-        margin-bottom: 20px;
-        margin-right: 120px;
-        display: grid;
-        grid-template-columns: 66% 33%;
-        gap: 1%;
+    
+      .mask-bottom {
         
-      }
-      
-      .imgright{
-        /*float: right;*/
-        margin-left: 120px;
-        margin-top: 20px;
-        margin-bottom: 20px;
-        display: grid;
-        grid-template-columns: 33% 66%;
-        gap: 1%;
-
-      }
-      
-      .mask-left {
-        
-        mask-image: linear-gradient(to right, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
+        mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
         z-index: 1;
       }
-      
-       .mask-right {
-        
-        mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1));
-        z-index: 1;
+  
+      /*tabs*/
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: 120px ;
       }
       
-      .meet-the-crew {
-        background-color: #262626;
-        height: 490px;
-        border-top: 10px solid #c0ad7e;
-        border-bottom: 10px solid #c0ad7e;
-        display: grid;
-        grid-template-columns: 120px 400px 400px 120px;
+      .tabs input[type="radio"] {
+        display: none; 
       }
       
-      .crew-text {
-        grid-area: 1/2/span 1/span 2;
-        z-index: 1;
-        color: #ffffff;
-        font-size: 2em;
-        margin-top: 50px;
+      .tabs label{
+        padding: 20px;
+        background-color: #e1e1e1;
+        border-top-left-radius: 20%;
+        border-top-right-radius: 20%;
+        width: 75px;
+        text-align: center;
       }
       
-      .twosidefade {
-        mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
-        height: 490px;
-        grid-area: 1/2/span 1/ span 4;
+      .tabs .content {
+        max-width: 1200px;
+       margin: 0px;
+        background-color: #d1d1d1;
+        order: 1;
+        display: none;
       }
       
-     
+      .tabs input[type="radio"]:checked + label + .content {
+        display: block;
+      }
+    
+      .tabs input[type="radio"]:checked + label {
+        background-color: #aaaaaa;
+      }
+      
+      
     </style>
   </head>
-  
-  
-  
+
   
   <body>
     <header>
@@ -133,8 +112,52 @@
        
     </header>
    
+    <div class="mask-bottom">
+    <img src="astral-express-crew.jpg" alt="description of image">
+    </div>
+    
+   <div class="tabs">
+    <input type="radio" id="Himeko" name="tabs" checked="checked">
+    <label for="Himeko">Himeko</label>
+    <div class="content">
+    <h2>Himeko-Navigator</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+
+    
+    <input type="radio" id="Welt-Yang" name="tabs">
+    <label for="Welt-Yang">Welt Yang</label>
+    <div class="content">
+    <h2>Welt Yang</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="March7" name="tabs">
+    <label for="March7">March 7</label>
+    <div class="content">
+    <h2>March 7</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="DanHeng" name="tabs">
+    <label for="DanHeng">Dan Heng</label>
+    <div class="content">
+    <h2>Dan Heng</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="Sunday" name="tabs">
+    <label for="Sunday">Sunday</label>
+    <div class="content">
+    <h2>Sunday</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="Caelus-Stelle" name="tabs">
+    <label for="Caelus-Stelle">Caelus/Stelle</label>
+    <div class="content">
+    <h2>Caelus/Stelle</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+  </div>
+  <!--"selectable tabs" creative with tutorial by iEatWebsites (https://www.youtube.com/watch?v=oLqdy95LZSw)-->
     <footer>
       <h3>intellectual property belongs to Cognosphere company</h3>
     </footer>
+    
   </body>
 </html>
