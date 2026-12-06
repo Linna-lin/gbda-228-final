@@ -52,14 +52,10 @@
       
      
       .characters {
-        margin: 50px;
+        margin: 50px ;
         border-radius: 30px;
-        background-color: #e1e1e1;
-        
+        background-color: #262626;
         border: 10px solid #000000;
-        
-      
-        
       }
       
       .content {
@@ -71,7 +67,7 @@
     
       .mask-bottom {
         
-        mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
         z-index: 1;
       }
   
@@ -80,7 +76,7 @@
         display: flex;
         flex-wrap: wrap;
         max-width: 1440px;
-        margin: 10px;
+        margin-top: 10px;
         
       }
       
@@ -90,25 +86,32 @@
       
       .tabs label{
         padding: 20px;
-        background-color: #e1e1e1;
+        background-color: #201d1d;
+        color: #e1e1e1;
         border-top-left-radius: 10px;
         border-top-right-radius: 10px;
-        width: 75px;
+        width: 120px;
         text-align: center;
-
+        font-size: 1.5em;
+        border: 3px solid #b29f74;
+        border-bottom: none;
       }
       
       .tabs .content {
-        max-width: 1200px;
+        width: 1200px;
         height: 500px;
         margin: 0px auto;
-        padding-left: 45px;
-        padding-right: 45px;
-        background-color: #d1d1d1;
-        border-radius: 20px;
+        padding-left: 60px;
+        padding-right: 60px;
+        background-color: #e1e1e1;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
         order: 1;
         display: none;
-        grid-area: 2/1/span 1/span 1;
+      }
+      
+      .tabs label:first-of-type {
+        margin-left: 50px;
       }
       
       .tabs input[type="radio"]:checked + label + .content {
@@ -116,33 +119,37 @@
       }
     
       .tabs input[type="radio"]:checked + label {
-        background-color: #aaaaaa;
+        background-color: #e1e1e1;
+        color: #1d1d1d;
       }
       
-      .tabs label:first-of-type {
-        margin-left: 30px;
-      }
       .description {
         width: 1200px;
         height: 500px;
         display: grid;
         grid-template-columns: 33% 33% 33%;
-        grid-template-rows: 20% 80%;
+        grid-template-rows: 30% 10% 60%;
         
       }
       
       .description h2 {
-        grid-area: 1/1/span 1/span 1;
+        grid-area: 1/1/span 1/span 2;
         font-size: 2.5em;
+        border-left: 5px solid #b29f74;
+        background-color: #f3f3f3; 
+      padding-left: 10px;
+        align-content: center ;
       }
       
       .description p {
-        grid-area: 2/1/span 1/span 1;
+        grid-area: 3/1/span 1/span 1;
         font-size: 1.5em;
+        padding-left: 70px;
+        border: 1px solid #000000;
       }
       
       .description img {
-        grid-area: 1/3/span 2/span 1;
+        grid-area: 1/3/span 3/span 1;
         width: 350px;
         margin: 20px;
         border-radius: 40px;
@@ -176,8 +183,8 @@
      <label for="Himeko">Himeko</label>
     <div class="content">
     <div class="description">
-      <h2>Himeko-Navigator</h2>
-     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+      <h2>Himeko</h2>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi </p>
       <img src="himeko-lightcone.jpg" alt="description of image">
      </div>
       </div>
