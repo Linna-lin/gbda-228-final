@@ -52,16 +52,19 @@
       
      
       .characters {
-        margin: 60px;
+        margin: 50px;
         border-radius: 30px;
         background-color: #e1e1e1;
         
         border: 10px solid #000000;
         
+      
+        
       }
       
       .content {
-        margin: 120px;
+        width: 1200px;
+        margin: 120px auto;
         
       }
       
@@ -92,12 +95,11 @@
         border-top-right-radius: 10px;
         width: 75px;
         text-align: center;
-        margin-left: 50px;
-        background-color: #eeeeee;
+
       }
       
       .tabs .content {
-        width: 1290px;
+        max-width: 1200px;
         height: 500px;
         margin: 0px auto;
         padding-left: 45px;
@@ -106,6 +108,7 @@
         border-radius: 20px;
         order: 1;
         display: none;
+        grid-area: 2/1/span 1/span 1;
       }
       
       .tabs input[type="radio"]:checked + label + .content {
@@ -116,6 +119,9 @@
         background-color: #aaaaaa;
       }
       
+      .tabs label:first-of-type {
+        margin-left: 30px;
+      }
       .description {
         width: 1200px;
         height: 500px;
@@ -143,6 +149,10 @@
         border: 5px solid #000000;
       }
       
+      .test {
+        background-color: #ee77ee;
+      }
+      
     </style>
   </head>
 
@@ -160,9 +170,10 @@
     </div>
     
     <div class="characters">
+   
    <div class="tabs">
     <input type="radio" id="Himeko" name="tabs" checked="checked">
-    <label for="Himeko">Himeko</label>
+     <label for="Himeko">Himeko</label>
     <div class="content">
     <div class="description">
       <h2>Himeko-Navigator</h2>
