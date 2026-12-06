@@ -93,11 +93,12 @@
         width: 75px;
         text-align: center;
         margin-left: 50px;
+        background-color: #eeeeee;
       }
       
       .tabs .content {
         width: 1290px;
-        height: 300px;
+        height: 500px;
         margin: 0px auto;
         padding-left: 45px;
         padding-right: 45px;
@@ -107,6 +108,20 @@
         display: none;
       }
       
+      .description {
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        grid-template-rows: 50% 50%;
+      }
+      
+      .descrition h2 {
+        grid-area: 1/1/span 1/span 1;
+      }
+      
+      .description p {
+        grid-area: 2/1/span 1/span 1;
+      }
+      
       .tabs input[type="radio"]:checked + label + .content {
         display: block;
       }
@@ -114,6 +129,8 @@
       .tabs input[type="radio"]:checked + label {
         background-color: #aaaaaa;
       }
+      
+      
       
       
     </style>
@@ -137,39 +154,56 @@
     <input type="radio" id="Himeko" name="tabs" checked="checked">
     <label for="Himeko">Himeko</label>
     <div class="content">
-    <h2>Himeko-Navigator</h2>
-     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
-
+    <div class="description">
+      <h2>Himeko-Navigator</h2>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+     </div>
+      </div>
     
     <input type="radio" id="Welt-Yang" name="tabs">
     <label for="Welt-Yang">Welt Yang</label>
     <div class="content">
+    <div class="description">
     <h2>Welt Yang</h2>
-     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+     </div>
+     </div>
     
     <input type="radio" id="March7" name="tabs">
     <label for="March7">March 7</label>
     <div class="content">
+      <div class="description">
     <h2>March 7</h2>
-     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+     </div>
+     </div>
     
     <input type="radio" id="DanHeng" name="tabs">
     <label for="DanHeng">Dan Heng</label>
     <div class="content">
+    <div class="description">
     <h2>Dan Heng</h2>
-     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
-    
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+     </div>
+     </div>
+     
     <input type="radio" id="Sunday" name="tabs">
     <label for="Sunday">Sunday</label>
     <div class="content">
+    <div class="description">
     <h2>Sunday</h2>
-     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+     </div>
+     </div>
     
     <input type="radio" id="Caelus-Stelle" name="tabs">
     <label for="Caelus-Stelle">Caelus/Stelle</label>
     <div class="content">
+    <div class="description">
     <h2>Caelus/Stelle</h2>
-     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+     </div>
+     </div>
   </div>
   <!--"selectable tabs" creative with tutorial by iEatWebsites (https://www.youtube.com/watch?v=oLqdy95LZSw)-->
       </div>
