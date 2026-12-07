@@ -5,13 +5,215 @@
     <title>HSR Astral Express Site</title>
     <!--fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="htstps://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    
+    <style>
+      body {
+        width: 1440px;
+        background-image: url("website-background.png");
+        background-attachment: fixed;
+        background-size: cover;
+       /* padding-left: 120px;
+        padding-right: 120px;*/
+        margin: 0px auto;
+        max-width: 1440px;
+        font-family: "noto sans";
+      }
+      
+      h1 {
+        color: #ffffff;
+      }
+      
+      h3 {
+        font-size: 2em;
+        color: #ffffff;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        display: grid;
+        background-color: #262626;
+        width: 1440px;
+        height: 75px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        z-index: 10;
+       
+       grid-template-columns: 120px 150px 450px 200px 200px 200px 120px;
+      align-content: center;
+       
+       color: #e1e1e1;
+       font-size: 1.5em;
+       text-align: center;
+      }
+      #space {
+        grid-area: 1/1/span 1/span 1;
+      }
+      #logo {
+        grid-area: 1/2/span 1/span 1;
+        width: 175px;
+      }
+      
+      #crew {
+        grid-area: 1/4/span 1/span 1;
+        align-content: center;
+        padding: 0px;
+      }
+      
+      #mission {
+        grid-area: 1/5/span 1/span 1;
+        align-content: center;
+      }
+      
+      #travels {
+        grid-area: 1/6/span 1/span 1;
+        align-content: center;
+      }
+      
+      footer {
+        background-color: #262626;
+        padding: 20px;
+      }
+      img {
+        width: 100%;
+      }
+      
+      a {
+        text-decoration: none;
+        color: #ffffff;
+      }
+      
+     
+      .characters {
+        margin: 50px ;
+        border-radius: 30px;
+        background-color: #262626;
+        border: 10px solid #000000;
+      }
+      
+      .content {
+        width: 1200px;
+        margin: 120px auto;
+        
+      }
+      
+    
+      .mask-bottom {
+        
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
+        z-index: 1;
+      }
+  
+      /*tabs*/
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1440px;
+        margin-top: 10px;
+        
+      }
+      
+      .tabs input[type="radio"] {
+        display: none; 
+      }
+      
+      .tabs label{
+        padding: 20px;
+        background-color: #201d1d;
+        color: #e1e1e1;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        width: 120px;
+        text-align: center;
+        font-size: 1.5em;
+        border: 3px solid #b29f74;
+        border-bottom: none;
+      }
+      
+      .tabs .content {
+        width: 1200px;
+        height: 500px;
+        margin: 0px auto;
+        padding-left: 60px;
+        padding-right: 60px;
+        background-color: #e1e1e1;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        order: 1;
+        display: none;
+      }
+      
+      .tabs label:first-of-type {
+        margin-left: 50px;
+      }
+      
+      .tabs input[type="radio"]:checked + label + .content {
+        display: block;
+      }
+    
+      .tabs input[type="radio"]:checked + label {
+        background-color: #e1e1e1;
+        color: #1d1d1d;
+      }
+      
+      .description {
+        width: 1200px;
+        height: 500px;
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        grid-template-rows: 20% 10% 60%;
+        
+      }
+      
+      .description h2 {
+        grid-area: 1/1/span 1/span 2;
+        font-size: 2.5em;
+        border-left: 5px solid #b29f74;
+        background-color: #f3f3f3; 
+      padding-left: 10px;
+        align-content: center;
+        margin: 0px;
+        margin-top: 25px;
+      }
+      
+      .description h3{
+        grid-area: 2/1/span 1/span 1;
+        font-size: 2em;
+        border-left: 5px solid #b29f74;
+        background-color: #201d1d;
+        color: #e1e1e1;
+        margin: 0px;
+        padding-left: 10px;
+        align-content: center;
+      }
+      
+      .description p {
+        grid-area: 3/1/span 1/span 1;
+        font-size: 1.5em;
+        padding-left: 70px;
+        border: 1px solid #000000;
+        margin: 0px;
+      }
+      
+      .description img {
+        grid-area: 1/3/span 3/span 1;
+        width: 350px;
+        margin: 20px;
+        border-radius: 40px;
+        border: 5px solid #000000;
+      }
+      
+      .test {
+        background-color: #ee77ee;
+      }
+      
+    </style>
   </head>
 
   
   <body>
-  <header>
+    <header>
       <a href="index.html">
       <div id="logo">
         <img src="hsr-logo.png" alt="description of image"></div>
@@ -31,5 +233,76 @@
       </div>
       
     </header>
+   
+    <div class="mask-bottom">
+    <img src="train.png" alt="description of image">
+    </div>
+    
+    <div class="characters">
+   
+   <div class="tabs">
+    <input type="radio" id="Belobog" name="tabs" checked="checked">
+     <label for="Belobog">Belobog</label>
+    <div class="content">
+    <div class="description">
+      <h2>Belobog</h2>
+      <h3>Jarilo-VI</h3>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi </p>
+      <img src="himeko-lightcone.jpg" alt="description of image">
+     </div>
+      </div>
+    
+    <input type="radio" id="Luofu" name="tabs">
+    <label for="Luofu">Luofu</label>
+    <div class="content">
+    <div class="description">
+    <h2>Luofu</h2>
+    <h3>Xianzhou</h3>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+      <img src="welt-lightcone.jpg" alt="description of image">
+     </div>
+     </div>
+    
+    <input type="radio" id="Penacony" name="tabs">
+    <label for="Penacony">Penacony</label>
+    <div class="content">
+      <div class="description">
+    <h2>Penacony</h2>
+    <h3>Asdana Star System</h3>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+        <img src="march-lightcone.png" alt="description of image">
+     </div>
+     </div>
+    
+    <input type="radio" id="Amphoreas" name="tabs">
+    <label for="Amphoreas">Amphoreas</label>
+    <div class="content">
+    <div class="description">
+    <h2>Amphoreas</h2>
+    <h3>Cosmos</h3>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+      <img src="danheng-lightcone.jpg" alt="description of image">
+     </div>
+     </div>
+     
+    <input type="radio" id="Planarcadia" name="tabs">
+    <label for="Planarcadia">Planarcadia</label>
+    <div class="content">
+    <div class="description">
+    <h2>Planarcadia</h2>
+    <h3>Ahatopia</h3>
+     <p>lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</p>
+      <img src="sunday-lightcone.jpeg" alt="description of image">
+     </div>
+     </div>
+   
+  </div>
+  <!--"selectable tabs" creative with tutorial by iEatWebsites (https://www.youtube.com/watch?v=oLqdy95LZSw)-->
+      </div>
+    
+    <footer>
+      <h3>intellectual property belongs to Cognosphere company</h3>
+    </footer>
+    
   </body>
 </html>
