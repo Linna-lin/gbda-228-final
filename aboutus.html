@@ -5,13 +5,108 @@
     <title>HSR Astral Express Site</title>
     <!--fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="htstps://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    
+    <style>
+      body {
+        width: 1440px;
+        background-image: url("website-background.png");
+        background-attachment: fixed;
+        background-size: cover;
+       /* padding-left: 120px;
+        padding-right: 120px;*/
+        margin: 0px auto;
+        max-width: 1440px;
+        font-family: "noto sans";
+      }
+      
+      h1 {
+        color: #ffffff;
+      }
+      
+      h3 {
+        font-size: 2em;
+        color: #ffffff;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        display: grid;
+        background-color: #262626;
+        width: 1440px;
+        height: 75px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        z-index: 10;
+       
+       grid-template-columns: 120px 150px 450px 200px 200px 200px 120px;
+      align-content: center;
+       
+       color: #e1e1e1;
+       font-size: 1.5em;
+       text-align: center;
+      }
+      #space {
+        grid-area: 1/1/span 1/span 1;
+      }
+      #logo {
+        grid-area: 1/2/span 1/span 1;
+        width: 175px;
+      }
+      
+      #crew {
+        grid-area: 1/4/span 1/span 1;
+        align-content: center;
+        padding: 0px;
+      }
+      
+      #mission {
+        grid-area: 1/5/span 1/span 1;
+        align-content: center;
+      }
+      
+      #travels {
+        grid-area: 1/6/span 1/span 1;
+        align-content: center;
+      }
+      
+      footer {
+        background-color: #262626;
+        padding: 20px;
+      }
+      img {
+        width: 100%;
+      }
+      
+      a {
+        text-decoration: none;
+        color: #ffffff;
+      }
+      
+      .mask-bottom {
+        
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
+        z-index: 1;
+      }
+  
+      .akivili {
+        margin: 120px;
+        padding: 30px;
+        background-color: #e1e1e1;
+        border-radius: 30px;
+        border: 8px solid #000000;
+        grid-template-columns: 33% 33% 33%;
+        
+      }
+      
+      
+    </style>
   </head>
 
   
   <body>
-  <header>
+    <header>
       <a href="index.html">
       <div id="logo">
         <img src="hsr-logo.png" alt="description of image"></div>
@@ -31,5 +126,21 @@
       </div>
       
     </header>
+   
+    <div class="mask-bottom">
+    <img src="parlor-car.png" alt="description of image">
+    </div>
+    
+    <div class="akivili">
+    <h2>Trailblaze</h2>
+      <p>"There are three directions on the compass of destiny — the Unknown, the Known, and the Unknowable. THEY can tolerate the Unkown, but will never bow to the Unknowable. Akivili left the isolated world of Pegana and continued to expand the unknown edges of the Universe, tryng to find an endpoint of the Tree of Existence. Unfortunately, Akivili's destiny was abruptly ende due to an accident."</p>
+      <p>— Data Bank Entry: Akivili the Trailblaze</p>
+    </div>
+    
+    
+    <footer>
+      <h3>intellectual property belongs to Cognosphere company</h3>
+    </footer>
+    
   </body>
 </html>
