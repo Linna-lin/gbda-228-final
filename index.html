@@ -49,6 +49,7 @@
        font-size: 1.5em;
        text-align: center;
       }
+      
       #space {
         grid-area: 1/1/span 1/span 1;
       }
@@ -143,20 +144,49 @@
         }
       }
       
-      .imgright{
-        /*float: right;*/
+      /*travel*/
+      .travel {
+        height: 500px;
         margin-left: 120px;
         margin-top: 20px;
         margin-bottom: 20px;
         display: grid;
-        grid-template-columns: 33% 66%;
-        gap: 1%;
+        grid-template-columns: 33% 67%;
+        grid-template-rows: 75% 25%;
+        overflow: hidden;
 
       }
        .mask-right {
-        
+        grid-area: 1/1/span 2/span 2;
         mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1));
         z-index: 1;
+         height: 100%;
+          object-fit: cover;
+         
+         img {
+           width: 100%;
+         
+         }
+      }
+      
+      .travel h3 {
+        grid-area: 1/1/span 1/span 1;
+        z-index: 2;
+      }
+      
+      .travel a {
+        padding: 10px;
+        border: 2px solid #ffffff;
+        border-radius: 30px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-size: 1.5em;
+      }
+      
+      #travellink {
+        grid-area: 2/1/span 1/span 1;
+        align-content: center;
+        z-index: 9;
       }
       
       .meet-the-crew {
@@ -288,9 +318,12 @@
     
     </div>
     
-      <div class="imgright">
+      <div class="travel">
         <h3>The Crew of the Astral Express each does their best to not only fulfill their roles and follow the path of Trailblazing, but also to help their fellow pathstriders</h3>
         
+        <div id="travellink">
+      <a href="travel.html">Our Journey</a>
+      </div>
         
         <div class="mask-right">
           <div class="fade">
@@ -300,6 +333,7 @@
   
     <footer>
       <h3>intellectual property belongs to Cognosphere company</h3>
+      <a href="https://hsr.hoyoverse.com/en-us/home?utm_source=hsrofficialweb&utm_medium=fab&utm_campaign=button">link</a>
     </footer>
   </body>
 </html>
