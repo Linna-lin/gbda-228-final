@@ -277,19 +277,29 @@ Date retrieved: [December 4, 2026]
         
       }
       
-      .avatar {
-        width: 100px;
-        height: 100px;
-        border-radius: 50%;
-        border: 2px solid #ffffff;
-        overflow: hidden;
-        grid-area: 2/2/span 1/span 1;
-      }
-      
       #crewlink {
         grid-area: 3/2/span 1/span 1;
         align-content: center;
         z-index: 9;
+      }
+      
+      .fade-character:hover {
+        width: 100%;
+        animation: fader-char 20s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        img {
+          opacity: 0%;
+        }
+        background-size: cover;
+      }
+      
+      @keyframes fader-char {
+        0% { background: url("astral-express-crew.jpg"); background-size: cover;}
+        16.67% { background: url("himeko-splash.png"); background-size: cover;}
+        33.34% { background: url("welt-splash.webp"); background-size: cover;}
+        50% { background: url("march-splash.webp"); background-size: cover;}
+        66.68% { background: url("danheng-splash.webp"); background-size: cover;}
+        83.35% { background: url("sunday-splash.webp"); background-size: cover;}
+  100% { background: url("astral-express-crew.jpg"); background-size: cover;}
       }
       
     /*fade animation */
@@ -340,7 +350,7 @@ Date retrieved: [December 4, 2026]
     <div class="content">
       
       <div id="bigtext">
-    <h1>Astral Express Welcomes You</h1>
+    <h1>Welcome Aboard the Astral Express</h1>
         </div>
     </div>
     
@@ -364,13 +374,10 @@ Date retrieved: [December 4, 2026]
       <a href="crew.html">Meet the Crew</a>
       </div>
       
-      <div class="avatar">
-      <img src="danheng-emoji.png" alt="description of image">
-      </div>
-
       <div class="twosidefade">
+        <div class="fade-character">
     <img src="astral-express-crew.jpg" alt="description of image">
-    </div>
+    </div></div>
     
     </div>
     
