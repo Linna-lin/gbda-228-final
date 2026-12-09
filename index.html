@@ -6,9 +6,10 @@
     <title>HSR Astral Express Site</title>
    
     <!--fonts-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel=q"preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
     
     <!--
 Code copied from: [https://www.youtube.com/watch?v=Y0RCPt5HpT8&t=628s]
@@ -40,11 +41,14 @@ Date retrieved: [December 4, 2026]
       
       h1 {
         color: #ffffff;
+        font-family: "playfair display sc"
       }
       
-      h3 {
-        font-size: 2em;
+      h2 {
+        font-family: "playfair display sc";
+          font-size: 2.5em;
         color: #ffffff;
+        line-height: 2em;
       }
       img {
         width: 100%;
@@ -166,9 +170,10 @@ Date retrieved: [December 4, 2026]
         
       }
       
-      .aboutus h3 {
+      .aboutus h2 {
         grid-area: 1/2/span 1/span 1;
         z-index: 2;
+        text-align: right;
       }
       
       .aboutuslink {
@@ -228,7 +233,7 @@ Date retrieved: [December 4, 2026]
          }
       }
       
-      .travel h3 {
+      .travel h2 {
         grid-area: 1/1/span 1/span 1;
         z-index: 2;
       }
@@ -249,6 +254,7 @@ Date retrieved: [December 4, 2026]
         z-index: 9;
         justify-self: left;
         transition: transform 0.5s;
+        
       }
       #travellink:hover {
         transform: scale(1.2);
@@ -278,8 +284,6 @@ Date retrieved: [December 4, 2026]
         grid-area: 1/2/span 1/span 1;
         z-index: 1;
         color: #ffffff;
-        font-size: 2em;
-        margin-top: 50px;
       }
       
       .twosidefade {
@@ -379,7 +383,7 @@ Date retrieved: [December 4, 2026]
         <div class="aboutuslink">
         <a href="aboutus.html">About Us</a></div>
         
-    <h3>The astral Express has travelled through the cosmos</h3>
+    <h2>The astral Express has travelled through the cosmos</h2>
         
         <div class="mask-left">
     <img src="astral-express-train.jpg" alt="description of image"></div>
@@ -387,7 +391,10 @@ Date retrieved: [December 4, 2026]
     </div>
     <!--Crew section-->
     <div class="meet-the-crew">
-      <div class="crew-text">Astral Express Crew</div>
+      <div class="crew-text">
+        <h2>
+          Astral Express Crew
+        </h2></div>
       
       <div id="crewlink">
       <a href="crew.html">Meet the Crew</a>
@@ -401,7 +408,7 @@ Date retrieved: [December 4, 2026]
     </div>
     
       <div class="travel">
-        <h3>The Crew of the Astral Express each does their best to not only fulfill their roles and follow the path of Trailblazing, but also to help their fellow pathstriders</h3>
+        <h2>The Crew of the Astral Express has embarked on journeys across the stars</h2>
         
         <div id="travellink">
       <a href="travels.html">Our Journey</a>
