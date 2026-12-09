@@ -90,8 +90,47 @@ Date retrieved: [December 4, 2026]
       }
       
       footer {
+        display: grid;
         background-color: #262626;
-        padding: 20px;
+        padding: 60px;
+        padding-left: 120px;
+        padding-right: 120px;
+        color: #e1e1e1;
+        grid-template-columns: 33% 33% 33%;
+        grid-template-rows: 33% 33% 33%;
+        img {
+          grid-area: 1/1/span 3/ span 1;
+          width: 50%;
+          padding-top: 40px;
+        }
+        a {
+          color: #e1e1e1;
+        }
+      }
+      
+      #ft-aboutus {
+        grid-area: 1/2/span 1/span 1;
+        align-content: center;
+      }
+      
+      #ft-crew {
+        grid-area: 2/2/span 1/span 1;
+        align-content: center;
+      }
+      
+      #ft-travels {
+        grid-area: 3/2/span 1/span 1;
+        align-content: center;
+      }
+      
+      #contact-us {
+        grid-area: 1/3/span 1/span 1;
+        align-content: center;
+      }
+      
+      #web-des {
+        grid-area: 3/3/span 1/span 1;
+        align-content: center;
       }
       img {
         width: 100%;
@@ -350,8 +389,23 @@ Date retrieved: [December 4, 2026]
     
   
     <footer>
-      <h3>intellectual property belongs to Cognosphere company</h3>
-      <a href="https://hsr.hoyoverse.com/en-us/home?utm_source=hsrofficialweb&utm_medium=fab&utm_campaign=button">link</a>
+      <img src="hsr-logo.png" alt="honkai starrail logo">
+      
+      <div id="ft-aboutus">
+      <a href="aboutus.html">About Us</a></div>
+      <div id="ft-crew">
+      <a href="crew.html">The Crew</a></div>
+      <div id="ft-travels">
+      <a href="travels.html">Our Journey</a></div>
+      
+      <div id="contact-us">
+      <p>Contact Us:</p>
+        <a href="https://hsr.hoyoverse.com/en-us/home?utm_source=hsrofficialweb&utm_medium=fab&utm_campaign=button">astralexpress@thenameless.ipc</a>
+      </div>
+      <div id="web-des">
+      <p>Website Designed By:</p>
+        <a href="mailto:n45lin@uwaterloo.ca">Na Lin (n45lin@uwaterloo.ca)</a>
+      </div>
     </footer>
   </body>
 </html>
