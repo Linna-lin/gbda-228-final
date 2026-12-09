@@ -91,49 +91,82 @@
       }
   
       .trailblaze {
-        height: 800px;
+        height: 500px;
         display: grid;
         margin: 120px;
-        background-color: #e1e1e1;
-        border-radius: 30px;
-        border: 8px solid #000000;
         grid-template-columns: 33% 33% 33%;
-        grid-template-rows: 20% 40% 40%;
+        grid-template-rows: 50% 50%;
+        color: #e1e1e1;
         
       }
       
-      .trailblze h2 {
-        grid-area: 1/1/span 1/span 2;
-        background-color: #262626;
-        align-content: center;
-        color: #e1e1e1;
+      .trailblaze h2 {
+        grid-area: 2/1/span 1/span 1;
+        align-content: end;
+        color: #000000;
+        text-align: center;
+        padding-bottom: 45px;
       
       }
       
       .trailblaze img {
-        grid-area: 2/2/span 1/span 1;
+        grid-area: 1/1/span 1/span 1;
         width: 80%;
         margin: 10%;
       }
       
       #akivili {
-        grid-area: 2/1/span 1/span 1;
+        grid-area: 1/2/span 1/span 2;
       }
       
       .nameless {
-        grid-area: 3/1/span 1/span 1;
+        grid-area: 2/2/span 1/span 2;
+      }
+      
+      .motto {
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        padding: 60px;
+        padding-left: 120px;
+        padding-right: 120px;
+        background-color: rgb(38, 38, 38, 0.75);
+        text-align: center;
+        border-top: 5px solid #cba26b;
+        border-bottom: 5px solid #cba26b;
+        
+      }
+      .motto h3 {
+        color: #cba26b;
+      }
+      .motto p {
+        font-size: 1.5em;
+        padding-left: 20px;
+        padding-right: 20px;
+        color: #e1e1e1;
+      }
+      #explore {
+        border-right: 1px solid #cba26b;
+      }
+      
+      #establish {
+        border-left: 1px solid #cba26b;
       }
       
       .express {
-        height: 500px;
+        height: 700px;
         display: grid;
         margin: 120px;
-        background-color: #e1e1e1;
-        border-radius: 30px;
-        border: 8px solid #000000;
         grid-template-columns: 67% 33%;
-        grid-template-rows: 20% 80%;
+        grid-template-rows: 40% 40% 20%;
+        color: #e1e1e1;
+      }
+      
+      #ex1 {
+        grid-area: 1/1/span 1/span 1;
+      }
         
+      .express a {
+        grid-area: 2/1/span 1/span 1;
       }
       
       
@@ -168,6 +201,7 @@
     <img src="parlor-car.png" alt="description of image">
     </div>
     
+    
     <div class="trailblaze">
     <h2>Trailblaze: The Path</h2>
       
@@ -184,15 +218,34 @@
       <img src="trailblaze-logo.png" alt="description of image">
     </div>
     
+    <div class="motto">
+    <div id="explore">
+      <h3>Explore</h3>
+      <p>unkown worlds to keep the journy moving forward.</p>
+      </div>
+      <div id="understand">
+      <h3>Understand</h3>
+      <p>and immerse themselves in local cultures.</p>
+      </div>
+      <div id="establish">
+      <h3>Establish</h3>
+      <p>and connect links between disparate worlds along endless path.</p>
+      </div>
+    </div>
+    
     <div class="express">
+      <div id="ex1">
     <h3>The Astral Express</h3>
       <p>"After the fall of Akivili, the Aeon of Trailblaze, THEIR trailblazing was inherited by THEIR followers, the Nameless, including the Astral Express that the Aeon once rode on. However, as the Cancer of All Worlds continues to spread, the star rails that the Express runs on also fell victim. The Express could barely run before the blight descended, and had no choice but to run aground when the rails become overly obstructed."</p>
       
       <p>The Astral Express only returned back onto the rails after being found and repaired by the current navigator, Himeko. It now continues to journy across the stars, tracing the steps of their fallen Aeon.</p>
-      
+      </div>
+      <!--<div id="ex2">
       <h3>The Crew</h3>
       <p>As the Express continues along the rails, many board and disembark the train. Amongst these, travelers that come from different worlds and stories depart on a voyage together as the Astral Express continues to trailblaze.</p>
+      </div>-->
       
+      <img src="ticket.png" alt="description of image">
       <a href="crew.html">Meet the Current Crew</a>
     </div>
     
