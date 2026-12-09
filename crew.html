@@ -29,6 +29,14 @@
         font-size: 2em;
         color: #ffffff;
       }
+      a {
+        text-decoration: none;
+        color: #ffffff;
+      }
+      
+      img {
+        width: 100%;
+      }
       header {
         position: sticky;
         top: 0;
@@ -115,16 +123,14 @@
       }
       
       
-      img {
-        width: 100%;
+      .maintext {
+        width: 800px;
+        margin: 120px auto;
+        text-align: center;
+        color: #e1e1e1;
+        font-size: 2em;
       }
       
-      a {
-        text-decoration: none;
-        color: #ffffff;
-      }
-      
-     
       .characters {
         margin: 50px ;
         border-radius: 30px;
@@ -161,6 +167,7 @@
       .tabs label{
         padding: 20px;
         background-color: #201d1d;
+        
         color: #e1e1e1;
         border-top-left-radius: 10px;
         border-top-right-radius: 10px;
@@ -211,7 +218,8 @@
         grid-area: 1/1/span 1/span 2;
         font-size: 2.5em;
         border-left: 5px solid #b29f74;
-        background-color: #f3f3f3; 
+        background-image: linear-gradient(to right, #201d1d, #201d1d, rgb(32, 29, 29, 0));
+        color: #cba26b;
       padding-left: 10px;
         align-content: center;
         margin: 0px;
@@ -221,9 +229,11 @@
       .description h3{
         grid-area: 2/1/span 1/span 1;
         font-size: 2em;
+        font-style: italic;
         border-left: 5px solid #b29f74;
-        background-color: #201d1d;
-        color: #e1e1e1;
+        background-image: linear-gradient(to right, #f3f3f3, #f3f3f3, rgb(243, 243, 243, 0));
+        
+        color: #201d1d;
         margin: 0px;
         padding-left: 10px;
         align-content: center;
@@ -287,7 +297,10 @@
     <div class="mask-bottom">
     <img src="astral-express-crew.jpg" alt="description of image">
     </div>
-    
+    <div class="maintext">
+    <h2>Many Crewmates have boarded and left as proud Nameless</h2>
+      <h2>Meet the Current Crew</h2>
+    </div>
     <div class="characters">
    
    <div class="tabs">
@@ -299,7 +312,7 @@
       <h3>Navigator</h3>
       <div class="story">
      <p>An adventurous scientist who encountered the Astral Express as a young women when it got stranded in her homeworld. After repairing it, she began her journey and now act as the navigator, leading her companions to trailblaze new worlds</p>
-      <div class="quote">
+      <div class="quote"><hr>
         <p>"The Express and I are like old friends — we've helped each other a lot. I fixed it so that it could get back to its original route, and in return it takes me to unknown frontiers"</p></div>
          <div class="cite">
       <p>— Himeko: Relationship with the Astral Express</p></div></div>
@@ -315,7 +328,7 @@
     <h3>Senior Crew</h3>
       <div class="story">
      <p>The wise and experienced senior crew member who comes from another world in search of something. Now aboard the Express, he guides and advises the younger crew members and protects them from the sidelines.</p>
-        <div class="quote">
+        <div class="quote"><hr>
         <p>"I was an animator for eight years — my life was pretty routine. I guess it was a little dull compared with adventuring, but work is a very worthwhile thing. It brings dreams to life."</p></div><div class="cite">
       <p>— Welt: Previous Professions</p></div></div>
       <img src="welt-lightcone.jpg" alt="description of image">
@@ -329,7 +342,7 @@
     <h2>March 7</h2>
     <h3>Junior Crew</h3>
         <div class="story">
-     <p>March 7 was first found in a floating piece of eternal ice, known as the 6-phase ice. After being awoken, she remembers nothing about her past, so she decided to travel with the Astral Express.</p><div class="quote"><p>"Every time I'm done sorting my album and look out the window, I always want to take another picture...Even though I've seen the view a thousand times, I still feel happy looking at the stars like this."</p></div><div class="cite">
+     <p>March 7 was first found in a floating piece of eternal ice, known as the 6-phase ice. After being awoken, she remembers nothing about her past, so she decided to travel with the Astral Express.</p><div class="quote"><hr><p>"Every time I'm done sorting my album and look out the window, I always want to take another picture...Even though I've seen the view a thousand times, I still feel happy looking at the stars like this."</p></div><div class="cite">
     <p>— March 7: Something to Share</p></div> </div>
         <img src="march-lightcone.png" alt="description of image">
      </div>
@@ -343,7 +356,8 @@
     <h3>Guard/Archivist</h3>
       <div class="story">
      <p>A cold and reserved young man who is reticent about his past. TO avoid his kind, he decided to travel with the Astral express. Dan Heng never talks much about his past. But after embarking on the journey and spending time with his fellow crewmates, he as accepted his past and continues to protect the crew with it.</p>
-       <div class="quote"> <p>"Once there are sufficient records int he data bank, the flow of individuals will link together seemingly indepent events"</p></div><div class="cite">
+       <div class="quote"> <hr>
+         <p>"Once there are sufficient records int he data bank, the flow of individuals will link together seemingly indepent events"</p></div><div class="cite">
       <p>— Dan Heng: Knowledge</p></div></div>
       <img src="danheng-lightcone.jpg" alt="description of image">
      </div>
@@ -357,7 +371,7 @@
     <h3>Junior Crew</h3>
       <div class="story">
      <p>After the events of Penacony, Sunday boarded the Express in hopes to seek the answers to the ideals and dreams he once held.</p>
-     <div class="quote"> <p>"There's always a paradise that needs to be built. That vow is like the sun in the sky — perhaps I'll melt and fall before reaching it...But some harships I must endure."</p></div><div class="cite">
+     <div class="quote"> <hr><p>"There's always a paradise that needs to be built. That vow is like the sun in the sky — perhaps I'll melt and fall before reaching it...But some harships I must endure."</p></div><div class="cite">
       <p>— Sunday: Future</p></div>
       </div>
         <img src="sunday-lightcone.jpeg" alt="description of image">
@@ -372,7 +386,7 @@
      <h3>Acting Navigator</h3>
       <div class="story">
     <p>After awaking on the Herta Spacestation with no memories of their past, the Trailblazer boards the Astral Express to eliminate dangers posed by the stellaron, such as the one inside them.</p>
-     <div class="quote"> <p>"When there is the chance to make a choice, make one you known you won't regret..."</p></div><div class="cite">
+     <div class="quote"> <hr><p>"When there is the chance to make a choice, make one you known you won't regret..."</p></div><div class="cite">
         <p>— Trailblazer: About Self</p></div></div>
       <img src="trailblazer-lightcone.jpg" alt="description of image">
      </div>
