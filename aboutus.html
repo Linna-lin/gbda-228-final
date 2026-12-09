@@ -198,11 +198,11 @@
       }
       
       .express {
-        height: 700px;
+        height: 450px;
         display: grid;
         margin: 120px;
         grid-template-columns: 67% 33%;
-        grid-template-rows: 60% 40%;
+        grid-template-rows: 80% 20%;
         color: #e1e1e1;
       }
       
@@ -220,6 +220,13 @@
       }
       .crewlink {
         grid-area: 2/1/span 1/span 1;
+        transition: transform 0.5s;
+        justify-self: left;
+        align-content: center;
+      }
+      
+      .crewlink:hover {
+        transform: scale(1.2);
       }
       
       
