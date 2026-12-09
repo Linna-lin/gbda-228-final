@@ -215,8 +215,21 @@
         }
       }
       
-      .test {
-        background-color: #ee77ee;
+      /*fade animation */
+      .fade {
+        width: 100%;
+        animation: fader 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        img {
+          opacity: 0%;
+        }
+        background-size: cover;
+      }
+      
+      @keyframes fader {
+        0% { background: url("belobog3.png"); background-size: cover;}
+        33.33% { background: url("belobog1.png"); background-size: cover;}
+        66.6% { background: url("belobog2.png"); background-size: cover;}
+  100% { background: url("belobog3.png"); background-size: cover;}
       }
       
     </style>
@@ -224,6 +237,7 @@
 
   
   <body>
+    
     <header>
       <a href="index.html">
       <div id="logo">
@@ -269,8 +283,9 @@
         <p>Holographic View</p>
       </div>
       <div class="img1">
+        <div class="fade">
       <img src="belobog3.png" alt="description of image">
-     </div>
+     </div></div>
       </div>
       </div>
     
