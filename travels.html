@@ -277,22 +277,84 @@
       }
       
       /*fade animation */
-      .fade {
+      .fade-belobog {
         width: 100%;
-        animation: fader 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        animation: fader-belobog 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
         img {
           opacity: 0%;
         }
         background-size: cover;
       }
       
-      @keyframes fader {
+      @keyframes fader-belobog {
         0% { background: url("belobog3.png"); background-size: cover;}
         33.33% { background: url("belobog1.png"); background-size: cover;}
         66.6% { background: url("belobog2.png"); background-size: cover;}
   100% { background: url("belobog3.png"); background-size: cover;}
       }
       
+      .fade-luofu {
+        width: 100%;
+        animation: fader-luofu 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        img {
+          opacity: 0%;
+        }
+        background-size: cover;
+      }
+      
+      @keyframes fader-luofu {
+        0% { background: url("luofu3.png"); background-size: cover;}
+        33.33% { background: url("luofu1.png"); background-size: cover;}
+        66.6% { background: url("luofu2.png"); background-size: cover;}
+  100% { background: url("luofu3.png"); background-size: cover;}
+      }
+      
+      .fade-penacony {
+        width: 100%;
+        animation: fader-penacony 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        img {
+          opacity: 0%;
+        }
+        background-size: cover;
+      }
+      
+      @keyframes fader-penacony {
+        0% { background: url("penacony3.png"); background-size: cover;}
+        33.33% { background: url("penacony1.png"); background-size: cover;}
+        66.6% { background: url("penacony2.png"); background-size: cover;}
+  100% { background: url("penacony3.png"); background-size: cover;}
+      }
+      
+      .fade-amph {
+        width: 100%;
+        animation: fader-amph 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        img {
+          opacity: 0%;
+        }
+        background-size: cover;
+      }
+      
+      @keyframes fader-amph{
+        0% { background: url("amph3.png"); background-size: cover;}
+        33.33% { background: url("amph1.png"); background-size: cover;}
+        66.6% { background: url("amph2.jpg"); background-size: cover;}
+  100% { background: url("amph3.png"); background-size: cover;}
+      }
+      .fade-arcadia {
+        width: 100%;
+        animation: fader-arcadia 10s cubic-bezier(0.75, 0, 0.25, 1) infinite;
+        img {
+          opacity: 0%;
+        }
+        background-size: cover;
+      }
+      
+      @keyframes fader-arcadia {
+        0% { background: url("arcadia3.png"); background-size: cover;}
+        33.33% { background: url("arcadia1.png"); background-size: cover;}
+        66.6% { background: url("arcadia2.png"); background-size: cover;}
+  100% { background: url("arcadia3.png"); background-size: cover;}
+      }
     </style>
   </head>
 
@@ -352,7 +414,7 @@
       <p>The Astral Express helped the Supreme guardian of Belobog seal the Stellaron that was plaguing the planet with the Eternal Freeze for centuries. They later helped reconnect the civilization with the rest of the cosmos with the help of the Interastral Peace Corporation.</p>
       </div>
       <div class="img1">
-        <div class="fade">
+        <div class="fade-belobog">
       <img src="belobog3.png" alt="description of image">
      </div></div>
       </div>
@@ -381,7 +443,8 @@
         <p>Holographic View</p>
       </div>
       <div class="img1">
-      <img src="belobog3.png" alt="description of image">
+        <div class="fade-luofu">
+      <img src="luofu3.png" alt="description of image"></div>
      </div>
       
      </div>
@@ -410,7 +473,8 @@
         <p>Holographic View</p>
       </div>
       <div class="img1">
-      <img src="belobog3.png" alt="description of image">
+      <div class="fade-penacony">
+      <img src="penacony3.png" alt="description of image"></div>
      </div>
      </div>
      </div>
@@ -439,7 +503,8 @@
         <p>Holographic View</p>
       </div>
       <div class="img1">
-      <img src="belobog3.png" alt="description of image">
+      <div class="fade-amph">
+      <img src="amph3.png" alt="description of image"></div>
      </div>
      </div>
      </div>
@@ -467,7 +532,8 @@
         <p>Holographic View</p>
       </div>
       <div class="img1">
-      <img src="belobog3.png" alt="description of image">
+      <div class="fade-arcadia">
+      <img src="arcadia3.png" alt="description of image"></div>
      </div>
      </div>
      </div>
